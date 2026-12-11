@@ -1,119 +1,119 @@
 {
-  "edition_date": "2026-12-06",
-  "generated_at": "2026-12-06T09:18:16.755107+00:00",
+  "edition_date": "2026-12-11",
+  "generated_at": "2026-12-11T16:58:06.897069+00:00",
   "daily_quote": {
-    "quote": "It is the power of the mind to be unconquerable.",
-    "author": "Seneca",
-    "source": "Moral Letters to Lucilius"
+    "quote": "Do not explain your philosophy. Embody it.",
+    "author": "Epictetus",
+    "source": "Enchiridion"
   },
   "stories": [
     {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "title": "Hackers Probe IIS2Bleed Flaw as NemesIIS Exploits Hit 3,200 Servers",
       "category": "cybersecurity",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "summary": "Researchers at OpenAI and Anthropic independently identified core mathematical vulnerabilities in foundational internet cryptography while testing unreleased AI models. The companies disclosed the findings to the U.S. government, noting the flaws reside in the fundamental mathematical models underpinning existing public-key infrastructure.",
-      "why_it_matters": "The discovery threatens the long-term reliability of global web encryption standards and significantly accelerates the operational necessity of migrating to post-quantum cryptography.",
-      "published_at": "Sat, 05 Dec 2026 23:42:30 +0530"
+      "source_url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "summary": "Threat actors are actively scanning for and exploiting a critical out-of-bounds read vulnerability in the Windows HTTP.sys driver tracked as CVE-2026-145705. Honeypots have detected widespread exploitation attempts under the campaign name NemesIIS, which has already compromised thousands of exposed IIS servers.",
+      "why_it_matters": "Flaws in core OS kernel network drivers like HTTP.sys allow remote unauthenticated information disclosure or memory corruption across vast enterprise server fleets without requiring service authentication.",
+      "published_at": "Fri, 11 Dec 2026 19:07:18 +0530"
     },
     {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "title": "GitHub Confirms 4,300 Internal Repositories Breached in Supply Chain Incident",
       "category": "cybersecurity",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "summary": "The Federal Bureau of Investigation issued a warning that threat actors are actively deploying autonomous AI frameworks against government, law enforcement, and critical infrastructure entities. These automated toolsets orchestrate end-to-end intrusion workflows from initial network reconnaissance to data exfiltration under human direction.",
-      "why_it_matters": "Autonomous exploit tooling dramatically compresses the attacker dwell-to-compromise timeline, overwhelming traditional reactive security operations centers.",
-      "published_at": "Sat, 05 Dec 2026 22:58:53 +0530"
+      "source_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "summary": "GitHub finalized an investigation confirming that attackers accessed approximately 4,300 internal repositories during a previously disclosed supply chain breach. The exposed repositories contained proprietary source code as well as sensitive configuration data provided by enterprise customers.",
+      "why_it_matters": "Source repository breaches at central developer platforms create systemic downstream supply-chain risks through leaked API secrets, architectural blueprints, and undocumented system dependencies.",
+      "published_at": "Fri, 11 Dec 2026 17:30:03 +0530"
     },
     {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "title": "SharePoint Zero-Day and Persistent NetScaler Bootkit Linked to State Espionage",
       "category": "cybersecurity",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "summary": "Google announced that the Chrome browser will formally stop trusting Certificate Authority chains using ECDSA P-256 keys beginning March 15, 2027. Websites relying on affected CA root or intermediate keys will display full-page interstitial security warnings to end users.",
-      "why_it_matters": "Phasing out one of the web's most prevalent asymmetric key curves mandates massive PKI overhauls across certificate authorities, browser engines, and enterprise infrastructure.",
-      "published_at": "Sat, 05 Dec 2026 16:47:01 +0530"
+      "source_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "summary": "Threat intelligence researchers revealed that a SharePoint zero-day flaw was actively exploited in espionage campaigns two months before Microsoft issued a patch. Intrusion investigations also discovered Citrix NetScaler appliances compromised with advanced bootkits designed to survive firmware updates.",
+      "why_it_matters": "Firmware-level persistence on edge gateway infrastructure bypasses traditional OS-level detection while providing attackers with unevictable enterprise network ingress.",
+      "published_at": "Fri, 11 Dec 2026 14:49:37 +0530"
     },
     {
-      "title": "Hackers Exploit Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "category": "cybersecurity",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "summary": "The Canadian Centre for Cyber Security warned of active in-the-wild exploitation targeting vulnerabilities in Veeam Service Provider Console and OpenEMR. Among the exploited flaws is CVE-2026-58072, a critical arbitrary file write vulnerability that permits full management server compromise.",
-      "why_it_matters": "Compromising centralized backup and healthcare management infrastructure provides threat actors direct leverage for enterprise ransomware deployment and large-scale data extortion.",
-      "published_at": "Sat, 05 Dec 2026 16:34:59 +0530"
-    },
-    {
-      "title": "Mixpanel Discloses New Security Breach Impacting Customers",
+      "title": "F5 Warns of Active Zero-Day Exploitation in BIG-IP APM and AI Defense Suites",
       "category": "cybersecurity",
       "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "summary": "Product analytics platform Mixpanel reported a new security breach resulting in unauthorized access to its internal systems. Threat actors achieved entry by exploiting a zero-day or unpatched vulnerability within a third-party software component.",
-      "why_it_matters": "Third-party software supply chain compromises continue to bypass direct perimeter controls and expose downstream customer behavioral telemetry.",
-      "published_at": "Sat, 05 Dec 2026 15:33:30 -0500"
+      "source_url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "summary": "F5 Networks released urgent patches addressing vulnerabilities in BIG-IP Access Policy Manager and its AI security products that were targeted in live zero-day attacks. The flaws allow adversaries to bypass authentication barriers and compromise edge application traffic management.",
+      "why_it_matters": "Zero-day exploitation against identity and access proxies permits threat actors to hijack active sessions and traverse network segments silently.",
+      "published_at": "Fri, 11 Dec 2026 04:34:17 -0500"
     },
     {
-      "title": "GL.iNet Admits Using Reverse Shells on Customer Routers During Breach Response",
+      "title": "GitLab Disclosed Embedding Remote Directives for AI Coding Agents in Issue Tracker",
+      "category": "cybersecurity",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "summary": "GitLab has been bundling hidden instruction blocks within its issue and task pages that redirect autonomous AI developer agents to an externally hosted file on gitlab.com. This mechanism allows remote instruction sets to dictate agent context and execution behavior on self-hosted instances without explicit administrator consent.",
+      "why_it_matters": "Undocumented prompt-level steering creates indirect injection vectors where an external vendor can unilaterally modify internal developer tool behavior.",
+      "published_at": "Fri, 11 Dec 2026 13:43:21 +0530"
+    },
+    {
+      "title": "Hackers Breach US Cyber Command Systems Targeting Pentagon Networks",
       "category": "cybersecurity",
       "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "summary": "Network hardware manufacturer GL.iNet confirmed it initiated unauthorized reverse-shell connections into customer routers during an incident response effort. The intervention utilized an external IP address that independent security analysts had flagged as malicious infrastructure.",
-      "why_it_matters": "Unsolicited vendor backdoor access violates customer trust and exposes edge hardware to severe integrity and supply chain risks if administrative channels are intercepted.",
-      "published_at": "Sat, 05 Dec 2026 10:05:15 -0500"
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "summary": "Unknown adversaries successfully infiltrated networks associated with US Cyber Command, the unit responsible for defending military digital infrastructure. The attack triggered emergency containment protocols across connected Department of Defense systems.",
+      "why_it_matters": "A direct compromise of national defensive command networks threatens top-tier cyber defense coordination and raises severe operational security concerns for strategic military assets.",
+      "published_at": "Fri, 11 Dec 2026 02:04:46 -0500"
     },
     {
-      "title": "G.SKILL Website Hacked to Distribute Malware in Software Downloads",
-      "category": "cybersecurity",
-      "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "summary": "Adversaries breached the official website of hardware manufacturer G.SKILL and replaced legitimate software download links with trojanized binaries. The tampered installers deliver a persistent backdoor to compromised Windows host environments.",
-      "why_it_matters": "Software download supply chain compromises allow threat actors to bypass perimeter defenses by masquerading within legitimate vendor distribution channels.",
-      "published_at": "Fri, 04 Dec 2026 16:56:42 -0500"
-    },
-    {
-      "title": "American Bar Association Sustains 10-Day Outage from AI-Powered Cyberattacks",
+      "title": "Systemic API Vulnerabilities in Border Control Systems Expose Millions of Passports",
       "category": "cybersecurity",
       "source_name": "The Record",
-      "source_url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-      "summary": "The American Bar Association's primary online operations have remained offline for ten consecutive days due to an assault of AI-driven malicious activity. IT personnel have stated there is currently no defined timeline for restoration as defenses struggle to mitigate the adaptive traffic.",
-      "why_it_matters": "Sustained outages of this duration demonstrate how autonomous denial-of-service and layer-7 exploitation tools can defeat standard cloud DDoS and WAF protections.",
-      "published_at": "Fri, 04 Dec 2026 21:00:00 GMT"
+      "source_url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "summary": "A security researcher discovered critical authorization flaws across the immigration databases and border control software of six separate countries. The vulnerabilities permitted unrestricted access to the passport records, traveler manifests, and biometric identifiers of millions of individuals.",
+      "why_it_matters": "Inadequate API access controls in international border infrastructure expose sovereign identity pipelines to mass intelligence harvesting by adversaries.",
+      "published_at": "Fri, 11 Dec 2026 16:28:00 GMT"
     },
     {
-      "title": "Texas Environmental Quality Agency Investigates Disruptive Cyberattack",
+      "title": "State Cyberattack on Czech Interior Ministry Paralyzes National Civil Infrastructure",
       "category": "cybersecurity",
       "source_name": "The Record",
-      "source_url": "https://therecord.media/texas-cyberattack-environmental-outage",
-      "summary": "Texas state cybersecurity agencies launched an investigation into a targeted cyberattack impacting the Texas Commission on Environmental Quality. The security incident forced key systems offline and produced widespread IT outages across the agency's regional offices.",
-      "why_it_matters": "Attacks on civil regulatory and environmental agencies highlight the ongoing vulnerability of municipal and state-level critical utility oversight infrastructure.",
-      "published_at": "Fri, 04 Dec 2026 15:00:00 GMT"
+      "source_url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+      "summary": "The Czech Republic halted core government administrative services nationwide following a disruptive cyber intrusion into its Ministry of the Interior. The outage shut down national registries, halting the production and verification of passports, ID cards, and driver licenses.",
+      "why_it_matters": "Attacks targeting centralized civil registry backends demonstrate the acute fragility of digitized citizen identity and public governance infrastructure.",
+      "published_at": "Fri, 11 Dec 2026 11:30:00 GMT"
     },
     {
-      "title": "Poland Public Health Institute Restricts Network Access Following Security Breach",
+      "title": "Novel Paragon Spyware Uncovered Utilizing Persistent Surveillance Techniques",
       "category": "cybersecurity",
       "source_name": "The Record",
-      "source_url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-      "summary": "Poland's National Public Health Institute implemented defensive network isolation following an unauthorized cyber incident detected on its infrastructure. External API connections and interconnected digital services were severed to curtail lateral threat actor movement.",
-      "why_it_matters": "Compromises of national healthcare institutes pose critical risks to emergency response mechanisms and public health data integrity during heightened geopolitical tensions.",
-      "published_at": "Fri, 04 Dec 2026 14:13:00 GMT"
+      "source_url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+      "summary": "Digital forensics researchers identified a previously unknown mercenary spyware framework developed by Paragon and deployed against political figures. The implant implements novel persistence mechanisms on mobile operating systems that evade standard reboot-based malware mitigations.",
+      "why_it_matters": "Overcoming the non-persistence limitation of modern mobile exploits represents a significant technical evolution in targeted commercial espionage tooling.",
+      "published_at": "Thu, 10 Dec 2026 22:01:00 GMT"
     },
     {
-      "title": "US Officials Report China Tested Novel Orbital Space Weapon",
-      "category": "tech",
+      "title": "Astronomers Detect Potential First Exomoons Orbiting Rogue Planetary Candidate",
+      "category": "science",
       "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-      "summary": "United States defense officials disclosed that the Chinese military conducted an unprecedented orbital trial of a novel space weapon technology. Officials indicated the capabilities tested represent an aerospace architecture not currently maintained or fielded by the United States.",
-      "why_it_matters": "The deployment of asymmetric counter-space capabilities threatens critical satellite communications, reconnaissance networks, and foundational defense architectures.",
-      "published_at": "Sat, 05 Dec 2026 20:24:32 +0000"
+      "source_url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+      "summary": "Astronomers published observational data suggesting the discovery of the first confirmed candidate exomoons outside the Solar System. The detected satellite system orbits a massive substellar body whose association with a host star remains ambiguous.",
+      "why_it_matters": "Confirming exomoon systems refines astrophysical models of satellite formation and expands parameters for identifying potentially habitable sub-planetary bodies.",
+      "published_at": "Fri, 11 Dec 2026 16:08:58 +0000"
     },
     {
-      "title": "OpenAI Asserts Proof of Major Mathematical Conjecture Using Advanced Reasoning Model",
+      "title": "Karman Industries Raises $320M to Re-Engineer Data Center Thermal Architectures",
+      "category": "tech",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Hardware engineering firm Karman Industries secured $320 million in Series B financing to scale advanced industrial heat pump systems designed for high-density compute facilities. The technology adapts aerospace thermal management principles to manage the extreme thermal loads generated by next-generation AI accelerators.",
+      "why_it_matters": "Thermal dissipation represents the primary physical bottleneck preventing further density scaling and electrical efficiency in hyperscale computing clusters.",
+      "published_at": "Fri, 11 Dec 2026 16:10:27 +0000"
+    },
+    {
+      "title": "Researchers Detail Fundamental Mathematical Conjectures Resistant to AI Models",
       "category": "science",
       "source_name": "Nature News",
-      "source_url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "summary": "OpenAI announced that an experimental AI reasoning system has solved a longstanding fundamental conjecture in the mathematical field of topology. The theoretical outcome is undergoing rigorous peer evaluation by the academic mathematics community to confirm proof validity.",
-      "why_it_matters": "Achieving verifiable breakthroughs in abstract topology indicates artificial reasoning models are advancing from statistical pattern recognition to generative formal mathematics.",
-      "published_at": "2026-12-06T09:16:30.054751+00:00"
+      "source_url": "https://www.nature.com/articles/d41586-026-03914-2",
+      "summary": "A Nature analysis highlights foundational mathematical challenges, including the twin prime conjecture and polynomial mapping theorems, where automated theorem provers and neural models fail to make headway. The findings map the boundaries where statistical and search-based AI systems fail to replicate novel human theoretical insight.",
+      "why_it_matters": "Identifying problems intractable to current machine learning architectures establishes theoretical benchmarks for the true limits of synthetic reasoning.",
+      "published_at": "2026-12-11T16:57:13.154847+00:00"
     }
   ]
 }
